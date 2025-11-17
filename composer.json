@@ -1,0 +1,35 @@
+{
+  "name": "oat-sa/tao-package",
+  "description": "TAO is an Open Source Assessment platform that empowers you to build, deliver, and share innovative and engaging assessments online \u2013 in any language or subject matter.",
+  "license": "GPL-2.0-only",
+  "support": {
+    "issues": "http://forge.taotesting.com",
+    "forum": "https://forum.taotesting.com"
+  },
+  "authors": [
+    {
+      "homepage": "http://www.taotesting.com",
+      "name": "Open Assessment Technologies S.A."
+    }
+  ],
+  "keywords": [
+    "TAO Community - Open Source Assessment Software ",
+    "Tao",
+    "oat",
+    "open source",
+    "release 4.0",
+    "computer-based-assessment"
+  ],
+  "homepage": "http://www.taotesting.com",
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "require": {
+    "oat-sa/tao-community": "2022.11.6"
+  },
+  "config": {
+    "allow-plugins": {
+      "oat-sa/oatbox-extension-installer": true,
+      "oat-sa/composer-npm-bridge": true
+    }
+  }
+}
